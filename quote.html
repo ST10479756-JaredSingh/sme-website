@@ -1,0 +1,85 @@
+<!-- REFERENCES 
+  1. W3Schools - https://www.w3schools.com/
+  2. MDN Web Docs (Mozilla Developer Network) - https://developer.mozilla.org/
+  3. FreeCodeCamp - https://www.freecodecamp.org/
+  4. Codecademy (Free Tier) - https://www.codecademy.com/
+  5. The Odin Project - https://www.theodinproject.com/
+  6. GeeksforGeeks - https://www.geeksforgeeks.org/web-development/
+  7. TutorialsPoint - https://www.tutorialspoint.com/web_development_tutorials.htm
+  8. Coursera (Free HTML/CSS/JS Courses) - https://www.coursera.org/
+  9. Khan Academy - https://www.khanacademy.org/computing/computer-programming
+  10. JavaScript.info - https://javascript.info/
+  ===========================================================
+-->
+  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Empowering the Nation - Get a Quote</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <img src="https://i.pinimg.com/736x/10/6f/7e/106f7e5908a670d0d20537c13c774161.jpg" alt="Logo">
+    <h1>Empowering the Nation</h1>
+    <p>Upskilling domestic workers and gardeners since 2022</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <div class="dropdown">
+        <button class="dropbtn">Courses</button>
+        <div class="dropdown-content">
+            <a href="courses/first-aid.html">First Aid</a>
+            <a href="courses/sewing.html">Sewing</a>
+            <a href="courses/landscaping.html">Landscaping</a>
+            <a href="courses/life-skills.html">Life Skills</a>
+            <a href="courses/child-minding.html">Child Minding</a>
+            <a href="courses/cooking.html">Cooking</a>
+            <a href="courses/garden-maintenance.html">Garden Maintenance</a>
+        </div>
+    </div>
+    <a href="discounts.html">Discounts</a>
+    <a href="quote.html">Get a Quote</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<main>
+    <section>
+        <h2>Get a Quote</h2>
+        <form id="quoteForm" onsubmit="return calculateQuote();">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="courses">Select Courses (scrollable, hold Ctrl to select multiple)</label>
+            <select id="courses" name="courses" multiple required>
+                <option value="First Aid">First Aid (R1500)</option>
+                <option value="Sewing">Sewing (R1500)</option>
+                <option value="Landscaping">Landscaping (R1500)</option>
+                <option value="Life Skills">Life Skills (R1500)</option>
+                <option value="Child Minding">Child Minding (R750)</option>
+                <option value="Cooking">Cooking (R750)</option>
+                <option value="Garden Maintenance">Garden Maintenance (R750)</option>
+            </select>
+
+            <label for="message">Additional Information</label>
+            <textarea id="message" name="message" rows="3"></textarea>
+
+            <button type="submit">Calculate Quote</button>
+            <div id="quoteResult" style="margin-top:1rem;font-weight:bold;"></div>
+        </form>
+    </section>
+</main>
+
+<footer>
+    &copy; 2022-2025 Empowering the Nation. All rights reserved.
+</footer>
+
+<script src="quote.js"></script>
+</body>
+</html>
